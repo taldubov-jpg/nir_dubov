@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ניר דובוב - מורה פרטי</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <h1>ניר דובוב</h1>
+    <h2>מורה פרטי</h2>
+    <p>שיעורים פרטיים במתמטיקה, אנגלית, עברית ופיזיקה.<br>
+    יחס אישי, הבנה עמוקה והצלחה מובטחת!</p>
+
+    <form action="/submit" method="POST">
+        <input type="text" name="name" placeholder="שם מלא" required>
+        <input type="email" name="email" placeholder="אימייל" required>
+        <input type="text" name="phone" placeholder="טלפון" required>
+        <textarea name="message" placeholder="הודעה (לא חובה)"></textarea>
+        <button type="submit">שלח</button>
+    </form>
+
+    <footer>
+        📞 058-665-6422 | ✉️ nirdubov@gmail.com
+    </footer>
+
+</body>
+</html>
